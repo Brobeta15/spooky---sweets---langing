@@ -1,0 +1,39 @@
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+    column-gap: 60px;
+    margin-right: 60px;
+    margin-top: 30px;
+    width: auto;
+}
+
+.reserva-botao{
+    border-radius: 40px;
+    width: 150px;
+    height: 36px;
+    border-style: solid;
+    border-color: #1A1A1A;
+    background-color: #7FD13B;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #5b2c82;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.logo-img{
+    
+}
+
+.logo-img img{
+    height: 56px;
+}
